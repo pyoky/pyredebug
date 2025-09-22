@@ -1,0 +1,17 @@
+[project]
+name = "pyredebug"
+version = "0.1.0"
+description = "A minimal tracer for Python functions that outputs NDJSON traces of local variables."
+authors = [
+    { name = "pyoky", email = "me@pyoky.me" }
+]
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pyredebug"]
