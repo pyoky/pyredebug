@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-pyredebug/__init__.py
-pyredebug/frame_trace.py
-pyredebug.egg-info/PKG-INFO
-pyredebug.egg-info/SOURCES.txt
-pyredebug.egg-info/dependency_links.txt
-pyredebug.egg-info/top_level.txt
